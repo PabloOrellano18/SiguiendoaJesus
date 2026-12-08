@@ -173,7 +173,7 @@ footer p{margin:0}
 </div></div>
 <nav aria-label="Principal"><div class="wrap">
   <a class="brand" href="#inicio"><svg width="36" height="36" viewBox="-110 -110 220 220" aria-hidden="true"><use href="#logo" x="-110" y="-110" width="220" height="220"/><path d="M0 -24 L4 -10 L0 4 L-4 -10Z" fill="#d6a94a" transform="rotate(25 0 -10)"/></svg>Siguiendo a Jesús</a>
-  <div class="links"><a href="#domingo">Domingo</a><a href="#mision">Misión</a><a href="#pastores">Pastores</a><a href="#publicaciones">Publicaciones</a><a href="#oracion">Oración</a><a href="#redes">Redes</a></div>
+  <div class="links"><a href="#domingo">Domingo</a><a href="#mision">Misión</a><a href="#lideres">Líderes</a><a href="#publicaciones">Publicaciones</a><a href="#oracion">Oración</a><a href="#redes">Redes</a></div>
 </div></nav>
 
 <header class="band hero" id="inicio"><div class="wrap hgrid">
@@ -219,14 +219,14 @@ footer p{margin:0}
   <div class="route" id="route"></div>
 </div></section>
 
-<section class="band pastors" id="pastores"><div class="wrap two">
+<section class="band pastors" id="lideres"><div class="wrap two">
   <div>
-    <h2>Nuestros pastores</h2>
+    <h2>Nuestros líderes</h2>
     <p class="lead" style="margin-top:14px">Josías y Sabrina sirven a la iglesia guiando, enseñando y acompañando a cada familia. Si necesitás hablar o que oren por vos, acercate a ellos el domingo.</p>
   </div>
   <div class="pair">
-    <div class="pc"><div class="av">JL</div><h3>Josías Luna</h3><p>Pastor</p></div>
-    <div class="pc"><div class="av">ST</div><h3>Sabrina Trinajstic</h3><p>Pastora</p></div>
+    <div class="pc"><div class="av">JL</div><h3>Josías Luna</h3><p>Líder</p></div>
+    <div class="pc"><div class="av">ST</div><h3>Sabrina Trinajstic</h3><p>Líder</p></div>
   </div>
 </div></section>
 
@@ -254,7 +254,7 @@ footer p{margin:0}
     <form id="f" novalidate>
       <label for="fName">Nombre y apellido<input id="fName" autocomplete="name"></label>
       <label for="fMsg">¿Por qué querés que oremos?<textarea id="fMsg"></textarea></label>
-      <label class="chk" for="fPriv"><input type="checkbox" id="fPriv"> Que sea confidencial, solo para los pastores</label>
+      <label class="chk" for="fPriv"><input type="checkbox" id="fPriv"> Que sea confidencial, solo para los líderes</label>
       <div><button class="btn dark" type="submit">Preparar pedido</button></div>
       <p class="err" id="err" aria-live="polite"></p>
       <div class="out" id="out" aria-live="polite">
@@ -335,7 +335,7 @@ f.addEventListener('submit',e=>{e.preventDefault();
   const n=document.getElementById('fName').value.trim(),m=document.getElementById('fMsg').value.trim();
   if(!n||!m){err.textContent='Escribí tu nombre y tu motivo de oración.';out.classList.remove('on');return}
   err.textContent='';
-  const t=`Hola, soy ${n}. Quiero dejar un pedido de oración:\n\n${m}`+(document.getElementById('fPriv').checked?'\n\n(Confidencial: solo para los pastores)':'');
+  const t=`Hola, soy ${n}. Quiero dejar un pedido de oración:\n\n${m}`+(document.getElementById('fPriv').checked?'\n\n(Confidencial: solo para los líderes)':'');
   document.getElementById('outTxt').textContent=t;
   document.getElementById('sendWa').href='https://wa.me/5492612399299?text='+encodeURIComponent(t);
   out.classList.add('on');});
